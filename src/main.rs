@@ -19,6 +19,6 @@ fn main() {
         // Assigning XOR-ed value to array's elements
         c[i] = (a ^ b) as char;
         
-        print!("{:?},", c[i]);
+        print!(" {:#?}", c[i]);
     }
 }
